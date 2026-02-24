@@ -1,0 +1,214 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+}
+
+.main {
+  display: flex;
+
+  position: relative;
+  width: 483px;
+  height: 900px;
+  background-color: rgba(33, 9, 47, 1);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(213, 58, 255, 1);
+  width: 447px;
+  height: 245px;
+  position: absolute;
+  top: 200px;
+  left: 160px;
+  border-radius: 10px;
+  gap: 60px;
+}
+
+.card_1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(208, 208, 208);
+  width: 447px;
+  height: 245px;
+  position: absolute;
+  top: 500px;
+  left: 300px;
+  border-radius: 10px;
+}
+
+.long {
+  display: flex;
+  width: 447px;
+  height: 54px;
+  background-color: rgba(47, 47, 47, 1);
+  margin-top: 20px;
+}
+
+.long_1 {
+  display: flex;
+  justify-content: center;
+  width: 361px;
+  height: 38px;
+  background-color: rgba(173, 181, 190, 1);
+  margin-top: 20px;
+}
+
+.class {
+  display: flex;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  left: 900px;
+  top: 300px;
+  gap: 30px;
+}
+
+.div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.p_name {
+  display: flex;
+  margin-top: 200px;
+  margin-left: 50px;
+}
+
+.input {
+  width: 381px;
+  height: 45px;
+  border-radius: 24px;
+  border: solid 1px rgb(235, 234, 234);
+  cursor: pointer;
+}
+
+.name {
+  color: rgba(255, 255, 255, 1);
+  font-size: 14px;
+  margin-top: -200px;
+}
+
+.text_1 {
+  font-size: 12px;
+  margin-top: -20px;
+}
+
+.ball {
+  display: flex;
+  margin-top: 20px;
+  margin-left: 30px;
+  gap: 15px;
+}
+
+.ball_1 {
+  display: flex;
+  width: 46px;
+  height: 47px;
+  border-radius: 100%;
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.ball_2 {
+  display: flex;
+  width: 21px;
+  height: 21px;
+  border-radius: 100%;
+  background-color: rgba(213, 58, 255, 1);
+  border: solid 1px white;
+  margin-top: 13px;
+}
+
+.number {
+  display: flex;
+  justify-content: center;
+}
+
+.num {
+  font-size: 28px;
+  color: aliceblue;
+}
+
+.flex_1 {
+  display: flex;
+  justify-content: space-around;
+  gap: 300px;
+  margin-left: -30px;
+}
+
+.dadada {
+  display: flex;
+}
+.null {
+  font-size: 14px;
+  color: white;
+}
+
+.card_n {
+  width: 381px;
+  height: 45px;
+  border-radius: 24px;
+  border: solid 1px rgb(235, 234, 234);
+  cursor: pointer;
+}
+
+.num_1 {
+  font-size: 12px;
+  color: rgba(33, 9, 47, 1);
+}
+
+.flexxxxx {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.uaco {
+  display: flex;
+  align-items: center;
+  margin-left: 300px;
+}
+
+.in_flex {
+  display: flex;
+
+  gap: 5px;
+}
+
+.inp {
+  width: 80px;
+  height: 45px;
+  border-radius: 8px;
+  border: solid 1px rgb(227, 225, 225);
+  cursor: pointer;
+}
+
+.in {
+  width: 191px;
+  height: 45px;
+  border-radius: 8px;
+  border: solid 1px rgb(227, 225, 225);
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+.nanan {
+  display: flex;
+}
+
+.confirm {
+  background-color: rgba(33, 9, 47, 1);
+  color: aliceblue;
+  width: 381px;
+  height: 53px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: solid rgba(33, 9, 47, 1);
+  font-size: 18px;
+}
